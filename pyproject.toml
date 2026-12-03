@@ -1,0 +1,17 @@
+[project]
+name = "vgc-bench-course-agent"
+version = "1.0.0"
+description = "VGC-Bench doubles LLMPlayer adapted to the AltruAgent tournament protocol"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["httpx>=0.27,<1", "python-dotenv>=1.0", "mcp>=1.12,<2"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["agent", "altruagent"]
